@@ -227,7 +227,7 @@ function Onboarding({ onComplete }: { onComplete: () => void }) {
                 className="form-input"
                 value={companyName}
                 onChange={(e) => setCompanyName(e.target.value)}
-                placeholder="Ex: Bomunto SARL"
+                placeholder="Ex: Ma Société SARL"
                 autoFocus
               />
             </Field>

@@ -764,7 +764,7 @@ git commit -m "feat: license gate screen with trial banner"
 ### Task 8: Scaffold Kola Invoice Admin project
 
 **Files:**
-- Create entire project at: `/Users/mistert/Bomunto/02_Projets_Internes/kola/kola-invoice-admin/app/`
+- Create entire project at: `kola-invoice-admin/app/`
 
 **Step 1: Create project structure**
 
@@ -802,16 +802,16 @@ kola-invoice-admin/
 
 **Step 2: Install frontend dependencies**
 
-Run: `cd /Users/mistert/Bomunto/02_Projets_Internes/kola/kola-invoice-admin/app && npm install`
+Run: `cd kola-invoice-admin/app && npm install`
 
 **Step 3: Verify it compiles**
 
-Run: `cd /Users/mistert/Bomunto/02_Projets_Internes/kola/kola-invoice-admin/app && npx tauri build --debug 2>&1 | tail -5`
+Run: `cd kola-invoice-admin/app && npx tauri build --debug 2>&1 | tail -5`
 
 **Step 4: Commit** (in new git repo)
 
 ```bash
-cd /Users/mistert/Bomunto/02_Projets_Internes/kola/kola-invoice-admin
+cd kola-invoice-admin
 git init
 git add .
 git commit -m "feat: scaffold Kola Invoice Admin project"
